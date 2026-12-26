@@ -1,6 +1,6 @@
 <h1>Hi, I'm Patrick! <br/><a href="https://github.com/patrick">Programmer</a>, <a href="https://www.linkedin.com/in/patrick-okoye-508205240)">Cybersecurity Professional</a>, <a href="https://www.youtube.com/c/joshmadakor">YouTuber</a></h1>
 
-<h2>👨‍💻 Software Development Projects:</h2>
+<h2>👨‍💻 About me:</h2>
 
 - <b>Data Structures and Algorithms Practice (AlgoExpert)</b>
   - [Praciting DS & Algos in Python](https://github.com/joshmadakor1/Algorithms-Practice)
